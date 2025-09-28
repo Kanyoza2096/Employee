@@ -1,0 +1,41 @@
+{
+  "employees": [
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "number": "EMP002",
+      "jobRole": "Project Manager",
+      "monthlySalary": 85000,
+      "grade": "A",
+      "createdAt": "2025-09-28T09:54:15.123Z"
+    },
+    {
+      "id": 3,
+      "name": "Mike Johnson",
+      "number": "EMP003",
+      "jobRole": "HR Specialist",
+      "monthlySalary": 55000,
+      "grade": "B",
+      "createdAt": "2025-09-28T09:54:15.123Z"
+    },
+    {
+      "id": 4,
+      "name": "Alice Cooper",
+      "number": "EMP006",
+      "jobRole": "UI Designer",
+      "monthlySalary": 60000,
+      "grade": "B",
+      "createdAt": "2025-09-28T09:56:02.401Z"
+    },
+    {
+      "id": 5,
+      "name": "Madalitso Kanyoza",
+      "number": "8998u",
+      "jobRole": "Manager ",
+      "monthlySalary": 5555555555,
+      "grade": "A",
+      "createdAt": "2025-09-28T10:23:38.807Z"
+    }
+  ],
+  "nextId": 6
+}
